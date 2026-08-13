@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>DAG Orchestrator — Live Run</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="dag-name">DAG Orchestrator</h1>
+    <div id="summary" class="summary"></div>
+  </header>
+
+  <main>
+    <svg id="graph" width="100%" height="600" xmlns="http://www.w3.org/2000/svg"></svg>
+  </main>
+
+  <aside id="task-panel">
+    <h2>Task details</h2>
+    <div id="task-details">Click a node to see details.</div>
+  </aside>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
