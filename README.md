@@ -1,4 +1,4 @@
-# Mini Workflow Orchestrator
+# Mini Workflow Orchestrator - August 2026
 
 A small Airflow-style engine: define tasks as a DAG, run independent
 branches in parallel, retry failed tasks with exponential backoff,
